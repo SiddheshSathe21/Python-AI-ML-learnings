@@ -141,15 +141,15 @@ def game(n):
     
     sec_num = 7
 
-    print("============ Guess the Number =============")
+    print("============ Guess the Number ============= \n")
     while True:
         n = int(input("Enter the guessing number: "))
         if(n > 7):
-            print("Too high!")
+            print("Too high!\n")
         elif(n < 7):
-            print("Too low!")
+            print("Too low!\n")
         elif(n == 7):
-            print("Correct guess")
+            print("Correct guess !! \n")
             break
 
     return 1
